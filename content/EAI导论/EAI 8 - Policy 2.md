@@ -107,7 +107,7 @@ $$
 - $\tau$ 为智能体的轨迹，$p_\theta(\tau)$ 为使用当前策略 $\pi_\theta(a|s)$ 得到的轨迹的概率分布
 但这仍有一些困难，因为没有一个量是关于 $\theta$ 显式可导的，但我们需要求出这个期望的梯度，以便在训练时更新参数
 
-先不用蒙特卡洛近似，根据定义，可得
+根据定义，可得
 
 $$
 J(\theta) = \mathbb{E}_{\tau \sim p_\theta(\tau)} \left[ r(\tau) \right] = \int p_\theta(\tau) r(\tau) d\tau
